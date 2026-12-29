@@ -7,23 +7,12 @@
 </a>
 
 Desarrollo aplicaciones web, móviles y de escritorio enfocadas en arquitecturas limpias, sincronización en tiempo real e interfaces minimalistas. Cuando no estoy programando, diseño visuales 3D y shows de iluminación en vivo.
-
+const ethan = {
+  code: ["Web", "Mobile", "Desktop"],
+  focus: ["Arquitectura limpia", "Tiempo real", "UI minimalista"],
+  afterHours: ["Visuales 3D", "Live Lighting & VJing"],
+};
 </div>
-
----
-
-### Proyectos Destacados
-
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **Sistema de Transporte Escolar GPS** | Plataforma móvil y web para seguimiento en tiempo real, sincronización *offline-first* y alertas por geocercas circulares con roles de conductor, tutor y administrador. | `React Native` `Expo` `Firebase` `Supabase` |
-| [**Biblioteca Virtual Universitaria**](https://github.com/Eth4nSP/Biblioteca-Virtual) | Aplicación multiplataforma (Windows Desktop & Android) para gestión y lectura de libros EPUB/PDF con extracción automática de metadatos y almacenamiento seguro. | `Electron` `React` `Vite` `Supabase` |
-| **Lúmina (Slices)** | Editor y visor web de presentaciones full-stack construido bajo arquitectura MVC con inversión de dependencias. | `React` `TypeScript` `Node.js` `Express` `MongoDB` |
-| **tarjetasGO** | Aplicación móvil colaborativa de flashcards para estudio con autenticación y sincronización en la nube. | `React Native` `Expo` `Firebase` |
-| **CØRE 404 / SAKURA 404** | Plataforma web multimarca con rutas independientes, diseño responsivo y estéticas contrastantes (*dark tech* y *Y2K*). | `Next.js` `React` `Tailwind CSS` |
-| **MMOCore Plugin** | Plugin personalizado de mecánicas MMORPG para servidores Minecraft (Purpur) con sistema de clases, maná, habilidades y persistencia local. | `Java` `SQLite` |
-
----
 
 ### Stack Tecnológico
 
@@ -45,6 +34,9 @@ Desarrollo aplicaciones web, móviles y de escritorio enfocadas en arquitecturas
 ### Estadísticas
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Eth4nSP&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=9CA3AF" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eth4nSP&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=9CA3AF" alt="Top Languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Eth4nSP&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Eth4nSP&bg_color=0d1117&color=9CA3AF&line=2563EB&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
 </div>
