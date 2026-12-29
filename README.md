@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./hero.svg?v=2" width="100%" alt="Ethan Gerl" />
+  <img src="./hero-2.svg" width="100%" alt="Ethan Gerl" />
 </div>
 
 <div align="center">
