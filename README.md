@@ -1,4 +1,19 @@
 <div align="center">
+  <img src="./hero.svg" width="100%" alt="Ethan Serelis" />
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
 
 # Hola, soy Ethan Gerl
 
