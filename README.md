@@ -5,6 +5,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Full-Stack+%26+Mobile+Developer;Informatics+Engineering+Student;Real-Time+Systems+%7C+3D+%26+Live+Visuals" alt="Typing SVG" />
 </a>
+
 const ethan = {
   code: ["Web", "Mobile", "Desktop"],
   focus: ["Arquitectura limpia", "Tiempo real", "UI minimalista"],
