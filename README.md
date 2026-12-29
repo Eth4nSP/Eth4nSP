@@ -1,17 +1,6 @@
 <div align="center">
-  <img src="./hero.svg" width="100%" alt="Ethan Serelis" />
+  <img src="./hero.svg" width="100%" alt="Ethan Gerl" />
 </div>
-
-
-
-
-
-
-
-
-
-
-
 
 <div align="center">
 <a href="https://git.io/typing-svg">
