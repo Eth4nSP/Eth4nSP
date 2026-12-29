@@ -23,13 +23,16 @@
 <div align="center">
   
 **Frontend & Mobile**  
+
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,electron" />
+
 **Backend & Databases**  
 <img src="https://skillicons.dev/icons?i=nodejs,express,java,python,php,laravel,postgres,supabase,firebase,mongodb,sqlite,prisma" />
+
 **Herramientas & Creativo**  
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,blender" />
 </div>
----
 
 ### Estadísticas
 <div align="center">
