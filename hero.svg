@@ -44,11 +44,11 @@
 
   
   <circle cx="38" cy="34" r="4.5" fill="#2563EB" class="dot" />
-  <text x="52" y="38" fill="#60A5FA" font-size="11.5" letter-spacing="1.6" class="mono">ETHAN SERELIS // FULL-STACK &amp; LIVE VISUALS</text>
+  <text x="52" y="38" fill="#60A5FA" font-size="11.5" letter-spacing="1.6" class="mono">ETHAN GERL // FULL-STACK &amp; VJ</text>
 
   
   <text x="34" y="84" fill="#F8FAFC" font-size="24" font-weight="700" class="sans">
-    Código limpio en pantalla. Visuales 3D y luces en vivo.
+    Café y código en la mañana - Iluminación y diseños 3D en la noche.
   </text>
 
   
@@ -62,16 +62,16 @@
   
   <g class="mono" font-size="11" fill="#CBD5E1">
     <rect x="34" y="162" width="126" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="48" y="179">WEB · MOBILE</text>
+    <text x="48" y="179">WEB · DESKTOP · MOBILE</text>
 
     <rect x="170" y="162" width="108" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="186" y="179">REAL-TIME</text>
+    <text x="186" y="179">CLOUD COMPUTING</text>
 
     <rect x="288" y="162" width="112" height="26" rx="6" fill="#111827" stroke="#1E293B" />
     <text x="303" y="179">MINIMAL UI</text>
 
     <rect x="410" y="162" width="166" height="26" rx="6" fill="#111827" stroke="#2563EB" stroke-opacity="0.6" />
-    <text x="424" y="179" fill="#93C5FD">3D &amp; LIVE LIGHTING</text>
+    <text x="424" y="179" fill="#93C5FD">3D VISUALS &amp; LIGHTING</text>
   </g>
 
   
