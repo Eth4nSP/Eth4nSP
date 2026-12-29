@@ -7,10 +7,15 @@
 </a>
 
 const ethan = {
+
   code: ["Web", "Mobile", "Desktop"],
+  
   focus: ["Arquitectura limpia", "Tiempo real", "UI minimalista"],
+  
   afterHours: ["Visuales 3D", "Live Lighting & VJing"],
+  
 };
+
 </div>
 
 ### Stack Tecnológico
