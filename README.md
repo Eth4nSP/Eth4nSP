@@ -18,8 +18,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=520&lines=Full-Stack+%26+Mobile+Developer;Informatics+Engineering+Student;Real-Time+Systems+%7C+3D+%26+Live+Visuals" alt="Typing SVG" />
 </a>
 </div>
+
 ### Stack Tecnológico
 <div align="center">
+  
 **Frontend & Mobile**  
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,electron" />
 **Backend & Databases**  
@@ -28,6 +30,7 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,blender" />
 </div>
 ---
+
 ### Estadísticas
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=Eth4nSP&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
